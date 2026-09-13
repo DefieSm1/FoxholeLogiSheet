@@ -118,7 +118,7 @@
     "cmatCost": 15,
     "assmatCost": [ 0, 5, 0, 0, 0 ],
     "baseVehicle": "TruckAmbulanceResponder",
-    "productionTime": 1800,
+    "productionTime": 300,
     "faction": "W"
   },
   "TruckAmbulanceSalva": {
