@@ -34,7 +34,7 @@
     "ammoUsed": "Tenta Torpedo, 12.7mm",
     "itemSpecifics": {
       "general": [ "Can be carried by vehicles that support up to large sized shippables", "Requires aircraft parts for final assembly: Engine (Small) x3, Mechanical Parts (Small) x5" ],
-      "Driver": [ "Equipped with a low velocity barrel that deals 30% extra damage per shot", "$That's right folks, LV Torpedoes!", "$Deals High Explosive damage", "Increased chances to cause a leak" ]
+      "Driver": [ "Equipped with a low velocity barrel that deals 30% less damage per shot", "$That's right folks, LV Torpedoes!", "$Deals High Explosive damage", "Increased chances to cause a leak" ]
     },
     "pcmatCost": 25,
     "assmatCost": [ 85, 100, 20, 0, 0 ],
@@ -81,6 +81,22 @@
     },
     "pcmatCost": 40,
     "assmatCost": [ 0, 0, 50, 50, 0 ],
+    "rareCost": 2,
+    "productionTime": 3600,
+    "faction": "C"
+  },
+  "AircraftFighterHarpy": {
+    "name": "Daimon aK-5 \"Harpy\"",
+    "category": "Fighter Aircraft",
+    "description": "\"Harpy\" squadrons scream their arrival, confident in their aerial superiority and overwhelming destructive power when stacked up against their contemporaries. Fitted with a set of front-facing quad Anti-Tank guns and a ball-turret machine gun capable of full three-hundred-sixty-degree coverage, these heavy fighters assert dominance in the clouds. First launched form the western shores of Katoma, a squadron of \"Harpy\" fighters served to escord Consul Oktai out of the Alliant Union housed in an experimental airship. Several attempts on the young consul's life had come from within the Union itself. Legatus Prime Antinous feared for his safety and, refusing to sully the Legion's reputation with yet more subterfuge, instead opted for a tried and true Colonial strategy: indomitable force.",
+    "ammoUsed": "14.5mm, 20mm",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to large sized shippables", "Requires aircraft parts for final assembly: Engine (Small) x2, Mechanical Parts (Small) x7" ],
+      "Driver": [ "Equipped with a high velocity barrel that deals 50% extra damage per shot" ],
+      "Gunner": [ "Equipped with a high velocity barrel that deals 25% extra damage per shot", "Suppression causes enemies to lose stability", "$Deals Shrapnel damage" ]
+    },
+    "pcmatCost": 40,
+    "assmatCost": [ 0, 200, 50, 0, 0 ],
     "rareCost": 2,
     "productionTime": 3600,
     "faction": "C"
