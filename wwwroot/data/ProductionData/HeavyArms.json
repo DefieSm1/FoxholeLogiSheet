@@ -163,8 +163,8 @@
     "ammoUsed": "Green Ash Grenade, PT-815 Smoke Grenade, Tremola Grenade GPb-1",
     "crateSize": 5,
     "bmatCost": 50,
-    "rmatCost": 15,
-    "productionTime": 100,
+    "rmatCost": 35,
+    "productionTime": 50,
     "faction": "C"
   },
   "GrenadeLauncherTripod": {
