@@ -146,5 +146,13 @@
     "shellPlating": 15,
     "productionTime": 21600,
     "faction": "C"
+  },
+  "ShipTanker": {
+    "name": "Tümmler by VAC",
+    "category": "Large Ship",
+    "description": "The Venchin Auto Corporation's first foray into large overseas shipping vessels. The Tümmler is uniquely engineered to store, transfer, and safely transport large quantities of liquid from one continent to another or even directly to off-shore operations.",
+    "hullSegments": 8,
+    "shellPlating": 15,
+    "productionTime": 14400
   }
 }
