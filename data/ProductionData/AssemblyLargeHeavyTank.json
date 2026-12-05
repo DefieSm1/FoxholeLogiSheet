@@ -58,6 +58,21 @@
     "productionTime": 86400,
     "faction": "W"
   },
+  "BattleTankVeilcleave": {
+    "name": "Flood Veilcleave Mk. X",
+    "category": "Battle Tank",
+    "description": "This anti-air tank sports a prototype missile launcher turret combined with a smaller forward-facing cannon. Developed decades before it saw deployment, the Veilcleave was once a promise of future warfare technology. Fastness officials often requisitioned Veilcleaves to impress upon allied politicians and royals that Caoiva was technologically superior to the Meseans.",
+    "ammoUsed": "921 Ogre Rocket, 40mm",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to large sized shippables", "Uses Heavy Oil as fuel" ],
+      "Launcher Turret (Center)": [ "$Deals Shrapnel damage", "Always causes target to bleed" ],
+      "Turret": [ "$Deals Explosive damage", "Can penetrate armoured vehicles" ]
+    },
+    "steelCost": 75,
+    "assmatCost": [ 0, 0, 80, 65, 70 ],
+    "productionTime": 64800,
+    "faction": "W"
+  },
   "SuperTankAres": {
     "name": "O-75b \"Ares\"",
     "category": "Super Tank",
@@ -114,6 +129,21 @@
     "steelCost": 150,
     "assmatCost": [ 0, 0, 64, 40, 85 ],
     "productionTime": 86400,
+    "faction": "C"
+  },
+  "BattleTankLampades": {
+    "name": "Lance-50 \"Lampades\"",
+    "category": "Battle Tank",
+    "description": "Fitted with a repeater cannon, this unique iteration of the Lance series of tanks has a anti-air apparatus affixed to its turret. Its strange design causes ordinance to twist, spinning a web of fire in the sky. After a successful operation, Lance-50 crews oftne launch flares into the sky using the Lampades experimental rack-mounted turret. The brilliant display is purely entertainment, but those coordinating with Lance-50 crews will use their skyfire to take a short-but-necessary breather.",
+    "ammoUsed": "921 Ogre Rocket, 68mm",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to large sized shippables", "Uses Heavy Oil as fuel" ],
+      "Launcher Turret": [ "$Deals Shrapnel damage", "Always causes target to bleed" ],
+      "Turret": [ "$Deals Armour Piercing damage", "Can penetrate armoured vehicles", "High chance to penetrate armoured vehicles" ]
+    },
+    "steelCost": 75,
+    "assmatCost": [ 0, 0, 80, 65, 70 ],
+    "productionTime": 64800,
     "faction": "C"
   }
 }

@@ -294,6 +294,33 @@
         "outputAmounts": [ 1 ],
         "powerConsumption": 2,
         "productionTime": 60
+      },
+      {
+        "inputNames": [ "$ATCarnyx", "MaterialProcessedConstruction" ],
+        "inputAmounts": [ 1, 3 ],
+        "outputNames": [ "$ATBastard" ],
+        "outputAmounts": [ 1 ],
+        "powerConsumption": 12,
+        "productionTime": 3600,
+        "faction": "W"
+      },
+      {
+        "inputNames": [ "MaterialConstruction", "MaterialExplosive" ],
+        "inputAmounts": [ 65, 500 ],
+        "outputNames": [ "$AmmoATWhiteArrow" ],
+        "outputAmounts": [ 10 ],
+        "powerConsumption": 12,
+        "productionTime": 16200,
+        "faction": "W"
+      },
+      {
+        "inputNames": [ "$ATIgnifist", "MaterialProcessedConstruction", "AssemblyMaterialsT3" ],
+        "inputAmounts": [ 1, 10, 5 ],
+        "outputNames": [ "$ATBoltofZeus" ],
+        "outputAmounts": [ 1 ],
+        "powerConsumption": 12,
+        "productionTime": 3600,
+        "faction": "C"
       }
     ]
   },
@@ -446,6 +473,22 @@
         "outputAmounts": [ 10 ],
         "powerConsumption": 12,
         "productionTime": 6900
+      },
+      {
+        "inputNames": [ "MaterialExplosive", "MaterialConstruction" ],
+        "inputAmounts": [ 200, 50 ],
+        "outputNames": [ "$AmmoMortarBomblet" ],
+        "outputAmounts": [ 5 ],
+        "powerConsumption": 12,
+        "productionTime": 16200
+      },
+      {
+        "inputNames": [ "MaterialConstruction", "MaterialProcessedConstruction" ],
+        "inputAmounts": [ 100, 40 ],
+        "outputNames": [ "$MortarManticore" ],
+        "outputAmounts": [ 1 ],
+        "powerConsumption": 12,
+        "productionTime": 100
       }
     ]
   },
@@ -555,7 +598,15 @@
         "inputAmounts": [ 28, 15 ],
         "outputNames": [ "AmmoMissileShatter" ],
         "outputAmounts": [ 1 ],
-        "powerConsumption": 5,
+        "powerConsumption": 4,
+        "productionTime": 25
+      },
+      {
+        "inputNames": [ "MaterialHeavyExplosive", "MaterialConstruction" ],
+        "inputAmounts": [ 25, 10 ],
+        "outputNames": [ "AmmoAAOgre" ],
+        "outputAmounts": [ 1 ],
+        "powerConsumption": 4,
         "productionTime": 25
       }
     ]

@@ -146,7 +146,7 @@ p[b-5hibzi9b3z] {
 }
 /* /Shared/CategorySelect.razor.rz.scp.css */
 div[b-ta6x8vk70b] {
-    height: 60px;
+    min-height: 60px;
     width: 100%;
     justify-content: flex-start;
     background-color: #5E5E5E;
@@ -329,9 +329,9 @@ button[b-u35wagslav] {
 div[b-7eosmnskni] {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
     grid-gap: 5px;
-    padding: 5px;
+    padding: 5px 0 5px 5px;
+    overflow-y: scroll;
 }
 /* /Shared/ItemTooltip.razor.rz.scp.css */
 *[b-whlumbkcir] {

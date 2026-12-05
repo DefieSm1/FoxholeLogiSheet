@@ -11,6 +11,18 @@
     "productionTime": 90,
     "faction": "W"
   },
+  "UniformMedicCuirass": {
+    "name": "Physic's Cuirass",
+    "category": "Warden Armoured Medic Uniform",
+    "description": "Physicians assigned to decorated brigades are often highly valued and well-respected. Easily identified by their polished plate armour and distinct face coverings, in some parts of Caoiva, these men and women are treated as high-ranking officials.",
+    "itemSpecifics": {
+      "general": [ "$4 backpack slots", "$Bandages and Blood Plasma stack", "$First Aid Kits and Trauma Kits have reduced encumbrance", "$Very high reststance to light kinetic damage", "$High resistance to melee damage" ]
+    },
+    "crateSize": 5,
+    "bmatCost": 100,
+    "productionTime": 90,
+    "faction": "W"
+  },
   "UniformArmourBreastplate": {
     "name": "Gunner's Breastplate",
     "category": "Warden Armour Uniform",
@@ -106,6 +118,18 @@
     "bmatCost": 100,
     "productionTime": 90,
     "faction": "W"
+  },
+  "UniformMedicApron": {
+    "name": "Medicus Apron",
+    "category": "Colonial Armoured Medic Uniform",
+    "description": "This heavy plate apron gives extra protection to high-ranking medics deployed to the front line or high-stakes operations. While they may be skilled in the art of saving lives, a Medicus is equally capable of snuffing them out.",
+    "itemSpecifics": {
+      "general": [ "$4 backpack slots", "$Bandages and Blood Plasma stack", "$First Aid Kits and Trauma Kits have reduced encumbrance", "$Very high reststance to light kinetic damage", "$High resistance to melee damage" ]
+    },
+    "crateSize": 5,
+    "bmatCost": 100,
+    "productionTime": 90,
+    "faction": "C"
   },
   "UniformArmourVest": {
     "name": "Velian Flak Vest",

@@ -225,6 +225,15 @@
       {
         "inputNames": [ "MaterialConstruction" ],
         "inputAmounts": [ 110 ],
+        "outputNames": [ "$UniformMedicCuirass" ],
+        "outputAmounts": [ 10 ],
+        "powerConsumption": 12,
+        "productionTime": 8100,
+        "faction": "W"  
+      },
+      {
+        "inputNames": [ "MaterialConstruction" ],
+        "inputAmounts": [ 110 ],
         "outputNames": [ "$UniformArmourVest" ],
         "outputAmounts": [ 10 ],
         "powerConsumption": 12,
@@ -307,6 +316,15 @@
         "inputNames": [ "MaterialConstruction" ],
         "inputAmounts": [ 110 ],
         "outputNames": [ "$UniformNavalGarb" ],
+        "outputAmounts": [ 10 ],
+        "powerConsumption": 12,
+        "productionTime": 8100,
+        "faction": "C"  
+      },
+      {
+        "inputNames": [ "MaterialConstruction" ],
+        "inputAmounts": [ 110 ],
+        "outputNames": [ "$UniformMedicApron" ],
         "outputAmounts": [ 10 ],
         "powerConsumption": 12,
         "productionTime": 8100,
@@ -416,7 +434,15 @@
         "outputNames": [ "TorpedoMedium" ],
         "outputAmounts": [ 1 ],
         "powerConsumption": 6,
-        "productionTime": 240,
+        "productionTime": 240
+      },
+      {
+        "inputNames": [ "MaterialConstruction", "MaterialHeavyExplosive" ],
+        "inputAmounts": [ 4, 10 ],
+        "outputNames": [ "AmmoRPGCloudTooth" ],
+        "outputAmounts": [ 4 ],
+        "powerConsumption": 4,
+        "productionTime": 25,
         "faction": "W"
       }
     ]
