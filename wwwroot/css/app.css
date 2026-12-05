@@ -56,7 +56,8 @@ html, body {
 
 *::-webkit-scrollbar {
     display: block;
-    width: 12px;
+    width: 5px;
+    height: 5px;
 }
 
 *::-webkit-scrollbar-button {
@@ -64,11 +65,11 @@ html, body {
 }
 
 *::-webkit-scrollbar-track {
-    background-color: #00000000;
+    background-color: #000;
 }
 
 *::-webkit-scrollbar-track-piece {
-    background-color: #4d4d4d;
+    background-color: #000;
 }
 
 *::-webkit-scrollbar-thumb {

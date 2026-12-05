@@ -677,6 +677,19 @@
     "productionTime": 12500,
     "faction": "W"
   },
+  "ShipPatrolReefward": {
+    "name": "Rinnspeir Reefward Patrol Boat",
+    "category": "Light Boat",
+    "description": "Reefwards are specialist patrol boats sporting a sonar array to scan for encroaching enemy submersibles and a launcher to deploy depth charges against them. While not fitted for ship-to-ship combat, local gunship crews are often eager to provide cover when a reefward gets deployed.",
+    "ammoUsed": "Model-8 \"Kappa\"",
+    "itemSpecifics": {
+      "Mini Depth Charge (Stern)": [ "$Deals High Explosive damage" ]
+    },
+    "crateSize": 3,
+    "bmatCost": 450,
+    "productionTime": 15000,
+    "faction": "W"
+  },
   "ShipInfantrySombre": {
     "name": "K-81e \"Sombre\"",
     "category": "Infantry Boat",
@@ -688,6 +701,19 @@
     "crateSize": 3,
     "bmatCost": 200,
     "productionTime": 10000,
+    "faction": "C"
+  },
+  "ShipPatrolTrawler": {
+    "name": "Type F - \"Abyss Trawler\"",
+    "category": "Light Boat",
+    "description": "A sub-killer, Type Fs are equipped with a sonar array for patrolling shallows. Capable of launching depth charges to combat advancing submarines, but not equipped for ship-to-ship combat.",
+    "ammoUsed": "Model-8 \"Kappa\"",
+    "itemSpecifics": {
+      "Mini Depth Charge (Stern)": [ "$Deals High Explosive damage" ]
+    },
+    "crateSize": 3,
+    "bmatCost": 450,
+    "productionTime": 15000,
     "faction": "C"
   },
   "ShipBarge": {
@@ -749,5 +775,33 @@
     "crateSize": 3,
     "bmatCost": 150,
     "productionTime": 7500
+  },
+  "ShipSubmarineHodari": {
+    "name": "Hodari",
+    "category": "Submarine",
+    "description": "This small, single-ballast submersible has limited dive range but is far more manoeuvrable when compared to its larger counterpart. While submersed, Hodari is capable of firing mini-torpedoes and is fitted with a mounted machine gun for air defence when surfaced.",
+    "ammoUsed": "Quillback Torpedo, 12.7mm",
+    "itemSpecifics": {
+      "Gunner (Bow)": [ "$Deals Armour Piercing damage", "High chance to penetrate armoured vehicles", "Additional 100% chance to penetrate armoured vehicles" ],
+      "Gunner (Stern)": [ "Equipped with a high velocity barrel that deals 20% extra damage per shot", "Suppression causes enemies to lose stability", "$Deals Heavy Kinetic damage" ]
+    },
+    "crateSize": 3,
+    "rmatCost": 125,
+    "productionTime": 6250,
+    "faction": "W"
+  },
+  "ShipSubmarinePalaemon": {
+    "name": "AF-e \"Palaemon\"",
+    "category": "Submarine",
+    "description": "The AF-e is cheap, short-range submarine designed for hit-and-run missions. Operating mostly in shallows, this port defender is equipped with a mounted anti-air machinegun for defence and fires mini-torpedoes when diving.",
+    "ammoUsed": "Quillback Torpedo, 12.7mm",
+    "itemSpecifics": {
+      "Gunner (Bow)": [ "$Deals Armour Piercing damage", "High chance to penetrate armoured vehicles", "Additional 100% chance to penetrate armoured vehicles" ],
+      "Gunner (Stern)": [ "Equipped with a high velocity barrel that deals 20% extra damage per shot", "Suppression causes enemies to lose stability", "$Deals Heavy Kinetic damage" ]
+    },
+    "crateSize": 3,
+    "rmatCost": 125,
+    "productionTime": 6250,
+    "faction": "C"
   }
 }

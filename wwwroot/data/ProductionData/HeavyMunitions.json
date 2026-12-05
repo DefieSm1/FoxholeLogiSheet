@@ -115,6 +115,14 @@
     "ematCost": 35,
     "productionTime": 125
   },
+  "NavalBuoy": {
+    "name": "Naval Buoy",
+    "category": "Buoy",
+    "description": "Material required to build Crespine Netting.",
+    "crateSize": 5,
+    "bmatCost": 150,
+    "productionTime": 125
+  },
   "AmmoShell68": {
     "name": "68mm",
     "category": "Anti-Tank Ammo",
@@ -139,12 +147,16 @@
     "ematCost": 240,
     "productionTime": 200
   },
-  "NavalBuoy": {
-    "name": "Naval Buoy",
-    "category": "Buoy",
-    "description": "Material required to build Crespine Netting.",
+  "DepthChargeMini": {
+    "name": "Model-8 \"Kappa\"",
+    "category": "Depth Charge",
+    "description": "A small depth charge for combatting light submersibles.",
+    "itemSpecifics": {
+      "general": [ "$Deals High Explosive damage" ]
+    },
     "crateSize": 5,
-    "bmatCost": 150,
-    "productionTime": 125
+    "bmatCost": 80,
+    "hematCost": 15,
+    "productionTime": 100
   }
 }

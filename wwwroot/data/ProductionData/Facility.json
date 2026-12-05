@@ -159,6 +159,9 @@
   "UniformAmmoOvercoat": {
     "importCategory": "Uniforms"
   },
+  "UniformMedicCuirass": {
+    "importCategory": "Uniforms"
+  },
   "UniformArmourBreastplate": {
     "importCategory": "Uniforms"
   },
@@ -181,6 +184,9 @@
     "importCategory": "Uniforms"
   },
   "UniformTankSuit": {
+    "importCategory": "Uniforms"
+  },
+  "UniformMedicApron": {
     "importCategory": "Uniforms"
   },
   "UniformArmourVest": {
@@ -271,6 +277,9 @@
   "ATRifle": {
     "importCategory": "HeavyArms"
   },
+  "ATCarnyx": {
+    "importCategory": "HeavyArms"
+  },
   "MGCatara": {
     "importCategory": "SmallArms"
   },
@@ -344,6 +353,17 @@
     "productionTime": 250,
     "faction": "C"
   },
+  "ATBastard": {
+    "name": "The P-A-C \"Bastard\" Burst Launcher",
+    "category": "Anti-Tank RPG",
+    "description": "A quick-firing Propelled Ash Canister (or P-A-C) launcher. Dubbed the \"Bastard\", this dangerous prototype fires three independently propelled White Ash grenades to melt enemy armour. It earned its name for all the bones burned to ash while developing White Ash canisters sturdy enough to be fired without exploding.",
+    "ammoUsed": "White Arrow",
+    "itemSpecifics": {
+      "general": [ "$Deals Anti-Tank Explosive damage", "Deals damage to vehicle armour", "Causes damage over time to vehicle armour and infantry", "A weapon for more TF2 times" ]
+    },
+    "crateSize": 5,
+    "faction": "W"
+  },
   "AmmoMortarIncendiary": {
     "name": "Incendiary Mortar Shell",
     "category": "Mortar Ammo",
@@ -362,11 +382,37 @@
   "AmmoMortarHE": {
     "importCategory": "HeavyArms"
   },
+  "AmmoMortarBomblet": {
+    "name": "White Ember Bomblet",
+    "category": "Mortar Ammo",
+    "description": "This specially encased White Ash mortar round keeps the volatile payload from detonating on its operators. On impact, a plume of White Ash shreds enemy armour.",
+    "itemSpecifics": {
+      "general": [ "$Deals Anti-Tank Explosive damage", "Deals damage to vehicle armour", "Causes damage over time to vehicle armour and infantry" ]
+    },
+    "crateSize": 15
+  },
+  "MortarManticore": {
+    "name": "Manticore Mortar",
+    "category": "Mortar",
+    "description": "The Manticore is a unproven prototype design featuring a quad-barrel configuration. All four barrels fire simultaneously, raining down White Ash over a large area.",
+    "ammoUsed": "White Ember Bomblet",
+    "crateSize": 3
+  },
   "GrenadeATFlask": {
     "importCategory": "HeavyArms"
   },
   "ATIgnifist": {
     "importCategory": "HeavyArms"
+  },
+  "ATBoltofZeus": {
+    "name": "Bolt of Zeus",
+    "category": "Anti-Tank RPG",
+    "description": "Rarely witnessed on the battlefield, when its payload hits, like a gift from the gods, it shreds enemy armour in a brilliant explosion. A radio transcript from the first crew to test-fire the Bolt of Zeus expressed awe at the sight of its raw destructive power. That transcript ends abruptly.",
+    "itemSpecifics": {
+      "general": [ "$Deals Armour Piercing damage", "Can penetrate armoured vehicles", "High chance of disabling Track, Fuel, and Turret Tank subsystems", "High chance to penetrate armoured vehicles" ]
+    },
+    "crateSize": 5,
+    "faction": "C"
   },
   "GrenadeATSticky": {
     "importCategory": "HeavyArms"
@@ -392,8 +438,28 @@
   "AmmoATIndirect": {
     "importCategory": "HeavyArms"
   },
+  "AmmoATWhiteArrow": {
+    "name": "White Arrow",
+    "category": "White Ash RPG Ammo",
+    "description": "A blazing, armour-shredding White Ash payload featuring a carefully designed frame that mitigates the potential for premature detonation.",
+    "itemSpecifics": {
+      "general": [ "$Deals Anti-Tank Explosive damage", "Deals damage to vehicle armour", "Causes damage over time to vehicle armour and infantry" ]
+    },
+    "crateSize": 15,
+    "faction": "W"
+  },
   "AmmoRPG": {
     "importCategory": "HeavyArms"
+  },
+  "AmmoRPGCloudTooth": {
+    "name": "Cloud Tooth Rocket",
+    "category": "Air-to-Surface Rocket",
+    "description": "These high-speed rockets penetrate enemy armour to efficiently disable vehicles when fired in quick succession.",
+    "itemSpecifics": {
+      "general": [ "$Deals Armour Piercing damage", "High chance to penetrate armoured vehicles", "...to be precise the chance is 100%" ]
+    },
+    "crateSize": 15,
+    "faction": "W"
   },
   "GrenadeTremola": {
     "importCategory": "HeavyArms"
@@ -486,6 +552,14 @@
       "general": [ "$Deals Armour Piercing damage", "High chance of disabling all vehicle subsystems" ]
     },
     "faction": "C"
+  },
+  "AmmoAAOgre": {
+    "name": "921 Ogre Rocket",
+    "category": "Anti-Air Rockets",
+    "description": "Surface-to-air rockets designed for rapid firing. Due to an erratic flight path, Ogre Rockets are suitable for covering large areas rather than precision strikes.",
+    "itemSpecifics": {
+      "general": [ "$Deals Shrapnel Damage", "Always causes target to bleed", "[INSERT SHREK JOKE HERE]" ]
+    }
   },
   "APMine": {
     "name": "Crow's Foot Mine",

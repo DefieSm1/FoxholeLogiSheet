@@ -1,5 +1,5 @@
 ﻿div {
-    height: 60px;
+    min-height: 60px;
     width: 100%;
     justify-content: flex-start;
     background-color: #5E5E5E;

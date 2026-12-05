@@ -92,6 +92,18 @@
     "productionTime": 600,
     "faction": "W"
   },
+  "MotorcycleAugur": {
+    "name": "Faden & Co. Augur Relay Bike",
+    "category": "Half-Track Motorcycle",
+    "description": "The Augur Relay Bike offers a fast, manoeuvrable radio jamming device, with metal plating for driver protection.",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to medium sized shippables" ]
+    },
+    "pcmatCost": 30,
+    "assmatCost": [ 3, 0, 0, 0, 0 ],
+    "productionTime": 600,
+    "faction": "W"
+  },
   "TruckHeavyRigger": {
     "name": "AU-A150 Taurine Rigger",
     "category": "Heavy-Duty Truck",
@@ -102,5 +114,25 @@
     "pcmatCost": 40,
     "productionTime": 600,
     "faction": "C"
+  },
+  "MotorcycleOracle": {
+    "name": "Kb-12 \"Oracle\"",
+    "category": "Half-Track Motorcycle",
+    "description": "This agile transmitter vehicle makes use of its unique tractor-like design to jam enemy radio transmissions and get out before being located.",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to medium sized shippables", "Honey I shrunk down the Half-Track!" ]
+    },
+    "pcmatCost": 30,
+    "assmatCost": [ 3, 0, 0, 0, 0 ],
+    "productionTime": 600,
+    "faction": "C"
+  },
+  "TruckConcrete": {
+    "name": "BMS - Stone Camel",
+    "category": "Flatbed Concrete Truck",
+    "description": "This modified Packmule features a concrete mixer that allows for easier transport and pouring of concrete anywhere on the battlefield.",
+    "cmatCost": 10,
+    "baseVehicle": "TruckFlatbed",
+    "productionTime": 300
   }
 }

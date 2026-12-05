@@ -34,7 +34,7 @@
     "ammoUsed": "Tenta Torpedo, 12.7mm",
     "itemSpecifics": {
       "general": [ "Can be carried by vehicles that support up to large sized shippables", "Requires aircraft parts for final assembly: Engine (Small) x3, Mechanical Parts (Small) x5" ],
-      "Driver": [ "Equipped with a low velocity barrel that deals 30% less damage per shot", "$That's right folks, LV Torpedoes!", "$Deals High Explosive damage", "Increased chances to cause a leak" ]
+      "Driver": [ "Equipped with a low velocity barrel that deals 30% less damage per shot", "$Deals High Explosive damage", "Increased chances to cause a leak", "Chance to cause a large leak" ]
     },
     "pcmatCost": 25,
     "assmatCost": [ 85, 100, 20, 0, 0 ],
@@ -70,6 +70,22 @@
     "rareCost": 12,
     "productionTime": 14400,
     "faction": "W"
+  },
+  "AircraftBomberWyvern": {
+    "name": "Tulka S2 Wyvern",
+    "category": "Rocket-Armed Aircraft",
+    "description": "The Tulka S2 excels at unleashing waves of destructive rockets onto armoured convoys. Like winged serpents rising from behind shoreline cliffs, Wyvern squadron dive and let loose a dozen rockets in quick fashion, lending them an infamous reputation among enemies of the ASB.",
+    "ammoUsed": "Cloud Tooth Rocket, 12.7mm",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to large sized shippables", "Requires aircraft parts for final assembly: Engine (Small) x2, Mechanical Parts (Small) x5" ],
+      "Driver": [ "Deals 175% of damage to vehicle armour", "$Deals Armour Piercing damage", "High chance to penetrate armoured vehicles" ],
+      "Gunner": [ "Suppression causes enemies to lose stability", "$Deals Heavy Kinetic damage" ]
+    },
+    "pcmatCost": 25,
+    "assmatCost": [ 85, 135, 30, 0, 0 ],
+    "rareCost": 4,
+    "productionTime": 3600,
+    "faction": "C"
   },
   "AircraftFighterToxot": {
     "name": "Toxot-902 \"Blind Silver\"",
@@ -144,6 +160,22 @@
     "assmatCost": [ 0, 0, 25, 40, 65 ],
     "rareCost": 12,
     "productionTime": 14400,
+    "faction": "C"
+  },
+  "AircraftTorpedoSiren": {
+    "name": "Daimon eO-1 \"Siren\"",
+    "category":"Torpedo Bomber Aircraft",
+    "description": "The Daimon eO-1 is a specialist bomber that excels at launching torpedoes at enemy forces in quick, deadly runs. While not the sturdiest aircraft, requiring backup in a dogfight, they've earned a reputation amongst sailors for the high-pitched keening of its engines as it dives towards its target.",
+    "ammoUsed": "Tenta Torpedo, 12.7mm",
+    "itemSpecifics": {
+      "general": [ "Can be carried by vehicles that support up to large sized shippables", "Requires aircraft parts for final assembly: Engine (Small) x2, Mechanical Parts (Small) x5" ],
+      "Gunner": [ "Suppression causes enemies to lose stability", "$Deals Heavy Kinetic damage" ],
+      "Driver": [ "Equipped with a low velocity barrel that deals 30% less damage per shot", "$Deals High Explosive damage", "Increased chances to cause a leak", "Chance to cause a large leak" ]
+    },
+    "pcmatCost": 40,
+    "assmatCost": [ 85, 100, 55, 0, 0 ],
+    "rareCost": 4,
+    "productionTime": 3600,
     "faction": "C"
   }
 }
