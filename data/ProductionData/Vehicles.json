@@ -33,7 +33,7 @@
     "ammoUsed": "68mm",
     "itemSpecifics": {
       "general": [ "Can be carried by vehicles that support up to large sized shippables" ],
-      "Cannoneer (Front)": [ "Equipped with a hight velocity barrel that deals 75% extra damage per shot", "$Deals Armour Piercing damage", "Can penetrate armoured vehicles", "High chance to penetrate armoured vehicles" ] 
+      "Cannoneer (Front)": [ "Equipped with a hight velocity barrel that deals 32.5% extra damage per shot", "$Deals Armour Piercing damage", "Can penetrate armoured vehicles", "High chance to penetrate armoured vehicles" ] 
     },
     "crateSize": 3,
     "rmatCost": 160,
