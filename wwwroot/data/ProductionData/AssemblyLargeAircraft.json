@@ -85,7 +85,7 @@
     "assmatCost": [ 85, 135, 30, 0, 0 ],
     "rareCost": 4,
     "productionTime": 3600,
-    "faction": "C"
+    "faction": "W"
   },
   "AircraftFighterToxot": {
     "name": "Toxot-902 \"Blind Silver\"",
