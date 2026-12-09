@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "FoxholeLogiSheet",
   "resources": {
-    "hash": "sha256-UjNzunDdSzG1U9FQ9It/6pZQdgOsxGWElCnrq6BddHI=",
+    "hash": "sha256-5KVbheyXdA6O/J+WOxluNBFuZGw+NrExYAJsqpV+Wo8=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -53,7 +53,7 @@
       "System.Text.RegularExpressions.wasm": "sha256-OkIChvr6zadALd4fx8WNvXckcZIHLCz3EwOP4DiyamY=",
       "System.Threading.wasm": "sha256-+xz9UiODD84+PEkIhb1EUS108ybzxSSKNkr+0Ju5pr0=",
       "System.Private.CoreLib.wasm": "sha256-GnjaRrPOWgVuThIRcJEHBfHqsEpQXGG/MfbB0h3dMyQ=",
-      "FoxholeLogiSheet.wasm": "sha256-v5Nxz9dXWwG/svfbSdM6GLUXrQzvIHuTtZvuwsU+qeU="
+      "FoxholeLogiSheet.wasm": "sha256-x++xVyiVvu5gYqJkou0XBtPOYyQcSxP1E4OM6rnELE8="
     }
   },
   "cacheBootResources": true,
